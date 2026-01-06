@@ -8,7 +8,7 @@ abstract: >-
   We present a hands-on light field display for shared XR to address the isolation of head-mounted displays. Using low-cost, off-the-shelf components, it projects a light field to create vivid 3D scenes with continuous parallax and integrates gesture tracking for intuitive interaction.
 cover:          assets/images/covers/2025_SIGA_XR_LF.jpg
 authors:
-  - Feifan Qu*
+  - Feifan Qu
   - Pengfei Shen
   - Li Liao
   - Yifan Peng
