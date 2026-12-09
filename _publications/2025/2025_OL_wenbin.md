@@ -14,7 +14,7 @@ cover:          assets/images/covers/OL_pic.png
 authors:
   - Wenbin Zhou*
   - Feifan Qu*
-  - Xiangyu Meny
+  - Xiangyu Meng
   - Zhenyang Li
   - Yifan Peng
 links:

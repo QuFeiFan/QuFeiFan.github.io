@@ -3,45 +3,37 @@ secondary_name: ""
 navbar_name: "Feifan Qu"
 
 positions:
-- logo: assets/images/badges/HKU.jpg  # Logo is optional
-  name: PhD Student @ HKU
-# - name: Position 2 without logo
-
+- logo: assets/images/badges/HKU.jpg
+  name: Ph.D. Student @ HKU
 
 email: "feifan.qu@connect.hku.hk"
-# cv_link: link-to-your-cv-file
-gscholar: 0QUvtRoAAAAJ&hl  # This is an example, replace it with your own Google Scholar ID
+gscholar: 0QUvtRoAAAAJ
 github: qufeifan
-twitter: Feifan_Qu  # Do not include the '@' symbol
-# wechat_qrcode: /assets/images/etc/wechat.jpg
-# wechat_prompt: >-
-#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
+twitter: Feifan_Qu
 linkedin: qufeifan
-# orcid: 0000-0000-0000-0000
+orcid: 0009-0002-4256-339X
 
 short_bio_text_justify: false
 short_bio: >-
   <p>
-  I am a first year PhD student in the Department of <a href="https://www.eee.hku.hk/" target="_blank">Electrical and Electronic Engineering</a> at <a href="https://www.hku.hk/" target="_blank">The University of Hong Kong</a>.
-  Currently, I am conducting research in the Computational Imaging & Mixed Representation Laboratory <a href="https://hku.welight.fun/" target="_blank">(WeLight@HKU)</a> led by <a href="https://www.eee.hku.hk/~evanpeng/" target="_blank">Dr. Evan Y. Peng</a>.
+  I am a second-year Ph.D. student in the <a href="https://ece.hku.hk/" target="_blank">Department of Electrical and Computer Engineering (ECE)</a> at <a href="https://www.hku.hk/" target="_blank">The University of Hong Kong</a>.
+  I conduct research in the Computational Imaging &amp; Mixed Representation Laboratory <a href="https://hku.welight.fun/" target="_blank">(WeLight@HKU)</a>, advised by <a href="https://web.ece.hku.hk/~evanpeng/" target="_blank">Prof. Yifan (Evan) Peng</a>.
   </p>
 
   <p>
-    I completed my bachelor's degree in Electronic Information Engineering at Xidian University, and further pursued a master's degree in Electrical and Electronic Engineering at The University of Hong Kong under the supervision of Dr. Evan Y. Peng.
+  Previously, I earned my bachelor's degree in Electronic Information Engineering from Xidian University and my MSc degree in Electrical and Electronic Engineering from The University of Hong Kong under the supervision of Prof. Yifan (Evan) Peng.
   </p>
 
   <p>
-  My current academic interests revolve around the areas of Holography, Computer Graphics, and XR.
+  My current research focuses on projection-based and multi-lens-array light field displays, computational optics, differentiable radiometry, real-time rendering, and XR.
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
-portrait_caption: >-
-  Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
 
 education:
 - name: The University of Hong Kong
   logo: assets/images/badges/HKU.jpg
-  position: Phd in Electrical and Electronic Engineering
+  position: Ph.D. in Electrical and Computer Engineering
   date: Sep 2025 - Present
 
 - name: The University of Hong Kong
@@ -49,12 +41,8 @@ education:
   position: MSc in Electrical and Electronic Engineering
   date: Sep 2022 - Dec 2023
 
-- name: Xidian University &
+- name: Xidian University & École Polytechnique de l'Université de Nantes
   logo: assets/images/badges/XDU_red.png
-  position: 
-
-- name: École Polytechnique de l'Université de Nantes
-  logo: assets/images/badges/Nante_blue.png
   position: Joint Bachelor's Program in Electronic Information Engineering
   date: Sep 2018 - Jul 2022
 
@@ -62,17 +50,16 @@ experience:
 - name: The University of Hong Kong
   logo: assets/images/badges/HKU.jpg
   position1: Research Assistant
-  date1: Feb 2024 - Present
+  date1: Feb 2024 - Aug 2025
   position2: Student Researcher
   date2: Sep 2022 - Aug 2023
 
 - name: Xidian University
   logo: assets/images/badges/XDU_red.png
   position1: Undergraduate Research Assistant
-  date1: Sep 2021 - June 2022
+  date1: Sep 2021 - Jun 2022
   position2: Undergraduate Researcher
   date2: Sep 2019 - Sep 2021
-  
 
 awards:
 - name: SID Display Week 2025 Student Travel Grant
@@ -89,8 +76,6 @@ awards:
   date: 2021
 - name: China-France Inspirational Schooling Scholarship
   date: 2020
-- name: Outstanding Secretary of the Communist Youth League Branch
-  date: 2019
 
 activity:
 - name: The University of Hong Kong
@@ -98,20 +83,29 @@ activity:
   position1: Lab Activity Coordinator
   date1: Feb 2024 - Present
 
-- name: Xidian University
-  logo: assets/images/badges/XDU_red.png
-  position1: Secretary of the Communist Youth League Branch
-  date1: Sep 2018 - Jun 2022
-  position2: Director of Outreach Department in Student Union
-  date2: Sep 2019 - Sep 2020
-
-- name: Hebei Zhengding High School
-  logo: assets/images/badges/SeniorHighSchool.png
-  position1: Class Leader
-  date1: Sep 2015 - Jun 2018
-  position2: Academic Representative
-  date2: Sep 2015 - Jun 2018
-  position3: President of the Club Union
-  date3: Sep 2016 - Jun 2017
-  position4: President of Student Union
-  date4: Sep 2016 - Jun 2017
+# =============================================================================
+# Archived Entries (kept for reference / recovery; not rendered on the website)
+# =============================================================================
+#
+# Archived from awards:
+# - name: Outstanding Secretary of the Communist Youth League Branch
+#   date: 2019
+#
+# Archived from activity:
+# - name: Xidian University
+#   logo: assets/images/badges/XDU_red.png
+#   position1: Secretary of the Communist Youth League Branch
+#   date1: Sep 2018 - Jun 2022
+#   position2: Director of Outreach Department in Student Union
+#   date2: Sep 2019 - Sep 2020
+#
+# - name: Hebei Zhengding High School
+#   logo: assets/images/badges/SeniorHighSchool.png
+#   position1: Class Leader
+#   date1: Sep 2015 - Jun 2018
+#   position2: Academic Representative
+#   date2: Sep 2015 - Jun 2018
+#   position3: President of the Club Union
+#   date3: Sep 2016 - Jun 2017
+#   position4: President of Student Union
+#   date4: Sep 2016 - Jun 2017
